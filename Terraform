@@ -1,0 +1,4 @@
+Terraform/
+    main.tf
+    variables.tf
+    .terraform.lock.hcl
